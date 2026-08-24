@@ -1,0 +1,14 @@
+.like-container {
+    margin: 20px;
+}
+
+#likeButton {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
